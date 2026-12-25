@@ -1,0 +1,6 @@
+*
+!*/
+!*.html
+!.gitignore
+!.assetsignore
+!wrangler.jsonc
